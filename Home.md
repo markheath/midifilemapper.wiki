@@ -1,8 +1,7 @@
 MIDI File Mapper is a utility designed to make it easy to map MIDI note events in MIDI files. A typical use would be to convert MIDI files containing drum beats to target a different drum sampler than the one they were written for. MIDI File Mapper can use Cakewalk SONAR drum maps and Steinberg Cubase drum maps, as well as its own more flexible mapping format.
 
 ## Download
-A link to the latest version of MIDI File Mapper can be found at
-[http://www.codeplex.com/midifilemapper/Release/ProjectReleases.aspx](http://www.codeplex.com/midifilemapper/Release/ProjectReleases.aspx).
+A link to the latest version of MIDI File Mapper can be found [here](https://github.com/markheath/midifilemapper/releases).
 
 ## Installation and Requirements
 MIDI File Mapper is installed using ClickOnce technology. Simply start the downloaded .application file to install MIDI File Mapper.
